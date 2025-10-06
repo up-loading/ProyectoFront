@@ -1,0 +1,23 @@
+<div class="barra-superior">
+  <h2>Hola: {{ usuario }}</h2>
+</div>
+
+<div class="contenido-principal">
+  <div class="lista-tarjetas">
+    <div 
+      class="tarjeta" 
+      *ngFor="let perro of perros" 
+      (click)="seleccionarPerro(perro)">
+      <img [src]="perro.imagen" alt="{{perro.nombre}}" />
+      <h3>{{ perro.nombre }}</h3>
+    </div>
+  </div>
+
+
+  <div class="detalle-perro">
+    <img [src]="perroSeleccionado.imagen" alt="{{perroSeleccionado.nombre}}" />
+    <h2>{{ perroSeleccionado.nombre }}</h2>
+    <p><strong>Esperanza de vida:</strong> {{ perroSeleccionado.esperanzaVida }}</p>
+    <p>{{ perroSeleccionado.descripcion }}</p>
+  </div>
+</div>

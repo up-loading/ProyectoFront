@@ -1,0 +1,60 @@
+.barra-superior {
+
+    display: flex;
+    justify-content: space-around;
+    height: 72px;
+    background-color: aquamarine;
+    backdrop-filter: blur(15);
+    border-radius:15px 15px 0px 0px ;
+    margin-inline: auto;
+}
+
+.contenido-principal {
+  display: flex;
+  margin: 20px;
+  gap: 20px;
+}
+
+/* Parte 1: lista de tarjetas */
+.lista-tarjetas {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tarjeta {
+  background: #e3f2fd;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.tarjeta:hover {
+  transform: scale(1.05);
+}
+
+.tarjeta img {
+  width: 100%;      /* ocupa todo el ancho del contenedor */
+  max-width: 100px; /* tamaño máximo */
+  height: auto;     /* mantiene proporción */
+  border-radius: 8px;
+}
+/* Parte 2: detalle */
+.detalle-perro {
+  flex: 2;
+  background: #f1f8e9;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.detalle-perro img {
+  max-width: 100%;     /* nunca más ancho que su contenedor */
+  max-height: 300px;   /* limita alto */
+  object-fit: contain;  /* mantiene proporción sin recortar */
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;      /* centra la imagen */
+}

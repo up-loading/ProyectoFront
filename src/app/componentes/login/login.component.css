@@ -1,0 +1,154 @@
+*{
+    font-family:sans-serif;
+}
+:host{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display: block;
+    height: 100vh;
+    width: 100%;
+    padding: 0;
+    background-image: url('https://static01.nyt.com/images/2018/03/18/fashion/16frenchie/16frenchie-superJumbo.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
+
+}
+header{
+    margin-top:30px ;
+    display: flex;
+    justify-content: space-around;
+    height: 72px;
+    width: 1200px;
+    background-color: aquamarine;
+    backdrop-filter: blur(15);
+    border-radius:15px 15px 0px 0px ;
+    margin-inline: auto;
+}
+.info{
+    width: 100%;
+    margin-left: 40px;
+}
+
+body{
+   
+    background-image: url('https://static01.nyt.com/images/2018/03/18/fashion/16frenchie/16frenchie-superJumbo.jpg');
+  
+}
+
+.container{
+
+    display: flex;
+    width: 1200px;
+    height: 600px;
+    margin-inline: auto;
+
+}
+.subContainer1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    border-radius: 0pxpx 0px 0px 15px;
+    background-color: rgba(0, 255, 255, 0.349);
+    backdrop-filter: blur(15px);
+    background-position: center;
+    background-size: cover;
+}
+.bienvenida1{
+    width: 70%;
+    height: 300px;
+    color: aliceblue;
+
+}
+.subContainer2{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    margin-inline:auto;
+    justify-content: center;
+    
+    align-items:center ;
+    background-color: rgb(11, 44, 44);
+    backdrop-filter: blur(15);
+    border-radius: 0px 0px 15px 0px;
+    padding-bottom: 30px;
+    color: rgb(222, 240, 247);
+}
+.cont{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 60%;
+    margin-inline:auto;
+}
+.title{
+    margin-bottom: 150px;
+}
+.correo{
+    width: 100%;
+    margin-inline:auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 50px;
+
+    
+}
+.correo p{
+   font-size: 1.3em;
+
+    
+}
+ button{
+    border: none;
+    border-radius: 7px;
+    padding: 10px;
+    background-color: azure;
+}
+h2{
+    width: 30%;
+}
+input{
+    width: 50%;
+    height: 20px;
+    font-size: 16px;
+    border-left: none;
+    border-top:none ;
+    border-right: none;
+    border-bottom: 1px solid white;
+    background-color: transparent;
+    color: aliceblue;
+}
+
+input.invalid {
+    display: block;
+    width: 50%;
+    height: 20px;
+    font-size: 16px;
+    border-left: none;
+    border-top:none ;
+    border-right: none;
+    border-bottom: 1px solid rgb(230, 36, 36);
+    background-color: transparent;
+    color: aliceblue;
+    margin-left: 20px;
+ 
+}
+
+.error-text {
+  color: red;
+
+}
+span{
+    width: 20%;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
